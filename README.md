@@ -82,10 +82,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/utkarshdhama03/leetcode/tree/master/0029-divide-two-integers) |
 | [0268-missing-number](https://github.com/utkarshdhama03/leetcode/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/utkarshdhama03/leetcode/tree/master/0029-divide-two-integers) |
 | [0268-missing-number](https://github.com/utkarshdhama03/leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/utkarshdhama03/leetcode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
